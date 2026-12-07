@@ -1,0 +1,6 @@
+{
+  "name": "DON BOSCO LEARN",
+  "description": "แพลตฟอร์มการจัดการเรียนรู้และระบบสอบออนไลน์อัจฉริยะด้วย AI สำหรับโรงเรียนและสถาบันการศึกษา (AI-Powered Learning Management & Examination Platform)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
